@@ -1,0 +1,17 @@
+{
+  "img_size": 224,
+  "resize": "Resize((224, 224)) on the full image (no crop)",
+  "color_mode": "RGB",
+  "scale": "pixel / 255 (ToTensor)",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "tta": "8 views = 4 rotations (0/90/180/270) x (no flip / horizontal flip), softmax averaged"
+}

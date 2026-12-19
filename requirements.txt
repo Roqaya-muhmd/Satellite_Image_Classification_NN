@@ -1,0 +1,5 @@
+# Inference only (timm is NOT needed to run predict.py)
+# Replace the lower bounds with the exact versions printed by the Kaggle cell in README.md
+torch>=2.0
+torchvision>=0.15
+Pillow>=9.0
