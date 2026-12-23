@@ -1,0 +1,11 @@
+image_id	label	confidence	true_label	correct
+1c1530575bf7.jpg	forest	86.35	forest	TRUE
+293572d3fb63.jpg	river	84.31	river	TRUE
+4087550bf80b.jpg	dense_residential	87.49	dense_residential	TRUE
+43c369887303.jpg	parking_lot	90.42	parking_lot	TRUE
+4927db4a4a12.jpg	sparse_residential	90.1	sparse_residential	TRUE
+4f43433101b8.jpg	harbor	88.78	harbor	TRUE
+552734077cd2.jpg	beach	89.12	beach	TRUE
+5a0d4f8c3030.jpg	baseball_field	93.29	baseball_field	TRUE
+5a766ac40f4c.jpg	medium_residential	87.74	medium_residential	TRUE
+7b1463c930bf.jpg	farmland	87.66	farmland	TRUE
